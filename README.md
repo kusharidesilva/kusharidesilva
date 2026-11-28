@@ -14,12 +14,14 @@
 
 <br>
 
-- 🎓 I'm a **Computer Science undergraduate at Saegis Campus**
-- 💻 Passionate about **Web Development & Software Engineering**
-- 🌱 Always learning **new technologies and improving my skills**
+- 🎓 I'm a **Computer Science graduate from Saegis Campus**
+- 💻 Passionate about **Web Design & Development**
+- 🎨 Interested in **UI/UX Design & Graphic Design**
+- 💼 Currently working as a **Junior Graphic & UI/UX Developer**
+- 🌱 Always learning new technologies and improving my skills
 - 👩‍💻 Explore my projects on [My Portfolio](https://kushari-desilva-portfolio.kusharidesilva3.workers.dev/)
 - 🤓 Always excited to **learn, build, and create new things**
-- 📫 How to reach me: **kusharidesilva3@gmail.com**
+- 📫 Reach me at **[kusharidesilva3@gmail.com](mailto:kusharidesilva3@gmail.com)**
 
 <br>
 
